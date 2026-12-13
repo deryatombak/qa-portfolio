@@ -1,6 +1,6 @@
-# QA Portfolio
+# qa-portfolio
 
-Manual testing practice and portfolio by Derya.
+Manual testing portfolio: test cases, bug reports and test plans for public demo applications.
 
 ## Test Cases
 
