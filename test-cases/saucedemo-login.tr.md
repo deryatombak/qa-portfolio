@@ -35,3 +35,16 @@
 - "Şifremi Unuttum" (Forgot password) linki yok.
 - CAPTCHA / "Robot değilim" doğrulaması yok.
 - "Beni Hatırla" (Remember me) checkbox'ı yok.
+
+## Kanıtlar (Ekran Görüntüleri)
+
+| Test Senaryosu | Ekran Görüntüsü |
+|-----------------|------------------|
+| TC-LOGIN-01 (başarılı giriş) | [screenshots/successful-login.png](screenshots/successful-login.png) |
+| TC-LOGIN-02 (geçersiz kullanıcı adı) | [screenshots/invalid-username-error.png](screenshots/invalid-username-error.png) |
+| TC-LOGIN-04 (kilitli kullanıcı) | [screenshots/locked-out-user-error.png](screenshots/locked-out-user-error.png) |
+
+## İlgili Bug Raporları
+
+- [BUG-001: `problem_user` için ürün görselleri bozuk/aynı](../bug-reports/BUG-001-problem_user-broken-images.md) (TC-LOGIN-14)
+- [BUG-002: `visual_user` için ürün fiyatları/düzeni yanlış](../bug-reports/BUG-002-visual_user-wrong-prices.md) (TC-LOGIN-17)

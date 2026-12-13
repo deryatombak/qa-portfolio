@@ -35,3 +35,16 @@
 - No "Forgot password" link.
 - No CAPTCHA / "I'm not a robot" verification.
 - No "Remember me" checkbox.
+
+## Evidence (Screenshots)
+
+| Test Case | Screenshot |
+|-----------|------------|
+| TC-LOGIN-01 (successful login) | [screenshots/successful-login.png](screenshots/successful-login.png) |
+| TC-LOGIN-02 (invalid username) | [screenshots/invalid-username-error.png](screenshots/invalid-username-error.png) |
+| TC-LOGIN-04 (locked out user) | [screenshots/locked-out-user-error.png](screenshots/locked-out-user-error.png) |
+
+## Related Bug Reports
+
+- [BUG-001: Product images are broken/identical for `problem_user`](../bug-reports/BUG-001-problem_user-broken-images.md) (TC-LOGIN-14)
+- [BUG-002: Product prices/layout are incorrect for `visual_user`](../bug-reports/BUG-002-visual_user-wrong-prices.md) (TC-LOGIN-17)
